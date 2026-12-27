@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.jois888/relaybench-86109-mcp",
+  "description": "Independent AI API Relay Station Rankings, Live 30-Minute Latency/Uptime Benchmarks, and Upstream Status MCP Server powered by 86109.com.",
+  "status": "active",
+  "repository": {
+    "url": "https://github.com/jois888/relaybench-86109-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://86109.com/",
+  "packages": [
+    {
+      "registry_type": "npm",
+      "identifier": "relaybench-86109-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
